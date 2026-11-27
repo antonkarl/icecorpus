@@ -1,0 +1,4 @@
+# Bad IP-MAT
+# from icecorpus parsing/sanity_checks/bad-ipmat.q
+CP.* idoms @IP-MAT|IP-MAT-SPE.*|IP-MAT=.*|IP-MAT-1.*
+CP.* idoms .*C.*

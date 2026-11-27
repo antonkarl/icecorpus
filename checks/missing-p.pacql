@@ -1,0 +1,7 @@
+# Missing P
+# from icecorpus parsing/sanity_checks/missing-p.q
+# Differs from CorpusSearch in punctuation: Treebank Studio skips every punctuation node;
+# CS skips only some, by their text.
+@PP idomsonly NP
+PP !hasindex
+NP !hasindex

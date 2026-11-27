@@ -1,0 +1,13 @@
+# Bad *T* trace
+# from icecorpus parsing/sanity_checks/bad-t-trace.q
+# CorpusSearch cannot run the original query (sanity.sh runs it, but it never
+# worked), so this translation is untested against it.
+IP-SUB.* idomsmod A.*P.*|N.*P.*|P.*P.*|Q.*P.* @[1]A.*P.*|N.*P.*|P.*P.*|Q.*P.*
+[1]A.*P.*|N.*P.*|P.*P.*|Q.*P.* idomsleaf \*T\*.*
+IP-SUB.* !hassister CONJP.*
+
+none:
+W.*P.* sameindex [1]A.*P.*|N.*P.*|P.*P.*|Q.*P.*
+
+none:
+CONJP.* idoms IP-SUB.*

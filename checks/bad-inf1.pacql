@@ -1,0 +1,6 @@
+# Infinitive without IP-INF 1
+# from icecorpus parsing/sanity_checks/bad-inf1.q
+IP.* idoms @[1](VB|DO|RD|BE|HV)
+IP.* idoms [2](VB|DO|RD|BE|HV)
+[1](VB|DO|RD|BE|HV) !hasindex
+[2](VB|DO|RD|BE|HV) !hasindex

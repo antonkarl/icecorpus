@@ -1,0 +1,6 @@
+# Bad *ICH* trace
+# from icecorpus parsing/sanity_checks/bad-ich-trace.q
+@CP.* idoms W.*
+CP.* doms [1].*
+[1].* idomsleaf \*ICH\*.*
+W.* sameindex [1].*

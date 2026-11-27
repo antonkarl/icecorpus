@@ -1,0 +1,5 @@
+# Bad NP-VOC
+# from icecorpus parsing/sanity_checks/bad-np-voc.q
+IP.* doms @NP-VOC
+NP-VOC !hasindex
+NP-VOC idoms .*-A|.*-D|.*-G

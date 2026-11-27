@@ -1,0 +1,21 @@
+# Bad PP case 2
+# from icecorpus parsing/sanity_checks/bad-pp-case2.q
+IP.* doms @[1]PP.*
+[1]PP.* idoms P
+P hassister NP
+NP !hasindex
+
+none:
+[2]PP.* idoms [1]PP.*
+
+either:
+NP idoms .*-D|.*-G
+P idomsleaf um|gegnum|kringum|umfram|umhverfis
+
+or:
+NP idoms .*-A|.*-G
+P idomsleaf frá|að|af|andspænis|ásamt|gagnvart|gegn|gegnt|handa|hjá|meðfram|undan|úr
+
+or:
+NP idoms .*-A|.*-D
+P idomsleaf til|auk|austan|án|handan|innan|meðal|milli|millum|neðan|norðan|ofan|sakir|sunnan|sökum|utan|vegna|vestan

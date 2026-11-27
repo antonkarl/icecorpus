@@ -1,0 +1,10 @@
+# Bad Passive Participle
+# from icecorpus parsing/sanity_checks/bad-passive.q
+# Two trees differ: ICE.def's nongap_ip names some indexed clauses (IP-SUB-SPE-1,
+# -2, -4) and not others (-3); PaCQL's labels match with any index, so a gapped
+# IP-SUB-SPE-3 counts as not gapped here.
+define: icepahc.def
+
+nongap_ip idoms @.*AN
+.*AN !hasindex
+nongap_ip !idoms BE.*|RD.*|MD.*

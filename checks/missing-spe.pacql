@@ -1,0 +1,11 @@
+# Missing SPE
+# from icecorpus parsing/sanity_checks/missing-spe.q
+# Differs from CorpusSearch: ICE.def's nonspe_ip has CP-ADV, CP-CAR ... only without an
+# index, so CS never flagged an indexed CP-ADV-1 without -SPE in direct speech.
+# PaCQL's labels match with any index, so this check flags those too.
+define: icepahc.def
+
+IP.*SPE.*|CP.*SPE.* doms @nonspe_ip
+
+none:
+IP-MAT-PRN doms nonspe_ip

@@ -1,0 +1,8 @@
+# Nonbranching NP
+# from icecorpus parsing/sanity_checks/nonbranching-np.q
+[1]NP.* idoms @[2]NP
+[1]NP.* !haslabel NP-ADV.*
+[2]NP !hasindex
+[1]NP.* !idoms CONJP.*
+[1]NP.* !idoms OTHER.*
+[2]NP !idomsleaf \*T.*|\*ICH.*

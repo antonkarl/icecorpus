@@ -1,0 +1,7 @@
+# Bad CP-ADV
+# from icecorpus parsing/sanity_checks/bad-cp-adv.q
+# One tree differs: a tree whose top holds (CODE *XXX*) and a QTP. CS takes the QTP as
+# the top node; here the tree's top is the bracket around both.
+[9].* idoms @CP-ADV.*
+[9].* !haslabel IP.*|PP.*|CONJP.*|CP-ADV.*
+[8].* idoms [9].*

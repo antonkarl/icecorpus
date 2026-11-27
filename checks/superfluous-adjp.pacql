@@ -1,0 +1,9 @@
+# Superfluous ADJP
+# from icecorpus parsing/sanity_checks/superfluous-adjp.q
+define: icepahc.def
+
+NP.*|WNP.* doms @ADJP|QP
+ADJP|QP !hasindex
+ADJP|QP idomsonly ADJ-.*|ADJR-.*|ADJS-.*|VA.*|Q.*
+ADJP|QP precedes noun
+ADJP|QP hassister noun

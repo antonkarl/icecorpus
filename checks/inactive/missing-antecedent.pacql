@@ -1,0 +1,6 @@
+# Missing antecedent
+# from icecorpus parsing/sanity_checks/missing-antecedent.q (not run by sanity.sh)
+@CP.* !idoms W.*
+CP.* idoms IP.*
+IP.* idomsmod ADJP.*|ADVP.*|NP.*|PP.* [1]ADJP.*|ADVP.*|NP.*|PP.*
+[1]ADJP.*|ADVP.*|NP.*|PP.* idomsleaf \*T\*.*

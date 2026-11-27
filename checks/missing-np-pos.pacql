@@ -1,0 +1,5 @@
+# Missing NP-POS
+# from icecorpus parsing/sanity_checks/missing-np-pos.q
+[9].* idoms @PRO.*
+[9].* !haslabel NP-POS.*
+PRO.* idomslemma minn|þinn|sinn|vor

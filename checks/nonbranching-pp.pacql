@@ -1,0 +1,5 @@
+# Nonbranching PP
+# from icecorpus parsing/sanity_checks/nonbranching-pp.q
+# Differs from CorpusSearch in punctuation: Treebank Studio skips every punctuation node;
+# CS skips only some, by their text.
+[1]PP.* idomsonly @[2]PP.*

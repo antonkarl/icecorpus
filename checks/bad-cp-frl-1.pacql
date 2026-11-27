@@ -1,0 +1,6 @@
+# Bad CP-FRL
+# from icecorpus parsing/sanity_checks/bad-cp-frl-1.q
+@CP-FRL.* labelexists
+
+none:
+ADJP-SPR|ADVP.*|NP.*|CP-FRL.*|CONJP idoms CP-FRL.*

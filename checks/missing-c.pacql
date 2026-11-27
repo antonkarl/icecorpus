@@ -1,0 +1,5 @@
+# Missing C
+# from icecorpus parsing/sanity_checks/missing-c.q
+@CP-CMP.*|CP-THT.*|CP-DEG.*|CP-REL.*|CP-CAR.*|CP-FRL.*|CP-CLF.*|CP-ADV.* idoms IP-SUB.*
+CP-CMP.*|CP-THT.*|CP-DEG.*|CP-REL.*|CP-CAR.*|CP-FRL.*|CP-CLF.*|CP-ADV.* !idoms C
+IP-SUB.* idomsnumber 1 !(VB.*S|BE.*S|DO.*S|HV.*S)

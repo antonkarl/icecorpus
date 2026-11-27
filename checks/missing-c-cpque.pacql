@@ -1,0 +1,7 @@
+# Missing C in embedded CP-QUE
+# from icecorpus parsing/sanity_checks/missing-c-cpque.q
+IP.* doms @CP-QUE|CP-QUE-SBJ
+CP-QUE|CP-QUE-SBJ !hasindex
+CP-QUE|CP-QUE-SBJ idoms IP-SUB.*
+CP-QUE|CP-QUE-SBJ !idoms C
+IP-SUB.* idomsnumber 1 !(VB.*S|BE.*S|DO.*S|HV.*S)

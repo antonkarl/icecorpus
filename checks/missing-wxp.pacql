@@ -1,0 +1,6 @@
+# Missing WXP
+# from icecorpus parsing/sanity_checks/missing-wxp.q
+IP.*|FRAG|QTP doms @[1]CP-REL.*|CP-CMP.*
+[1]CP-REL.*|CP-CMP.* !idomsleaf \*.*
+[1]CP-REL.*|CP-CMP.* !idoms W.*P.*
+[1]CP-REL.*|CP-CMP.* !idoms [2]CP-REL.*|CP-CMP.*

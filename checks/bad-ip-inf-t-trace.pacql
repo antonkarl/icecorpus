@@ -1,0 +1,7 @@
+# Bad *T*-trace insed IP-INF
+# from icecorpus parsing/sanity_checks/bad-ip-inf-t-trace.q
+IP-INF.* idoms @NP-OB.*
+IP.* idoms IP-INF.*
+NP-OB.* idomsleaf \*T\*.*
+NP.* sameindex NP-OB.*
+NP.* !idomsleaf \*.*

@@ -1,0 +1,10 @@
+# Bad Passive2
+# from icecorpus parsing/sanity_checks/bad-passive2.q
+# One tree differs (an empty *pro* subject, which CS does not count).
+define: icepahc.def
+
+nongap_ip idoms @.*AN
+nongap_ip idoms BE.*|RD.*
+.*AN idomslemma koma|fara|verða|standa
+nongap_ip idoms NP-SBJ.*
+NP-SBJ.* !idoms .*-D

@@ -1,0 +1,13 @@
+# Bad VB*
+# from icecorpus parsing/sanity_checks/bad-vb.q
+IP.* idoms @[1]VB.*|VAN
+[1]VB.*|VAN hassister [2]VB.*|VAN
+[1]VB.*|VAN !hassister CONJ
+
+none:
+[1]VB.*|VAN haslabel VAN
+[1]VB.*|VAN hasindex
+
+none:
+[2]VB.*|VAN haslabel VAN
+[2]VB.*|VAN hasindex

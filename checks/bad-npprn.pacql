@@ -1,0 +1,8 @@
+# Bare NP-PRN at IP level
+# from icecorpus parsing/sanity_checks/bad-npprn.q
+IP.* idoms @NP-PRN
+NP-PRN !hasindex
+IP.* idoms NP-SBJ.*
+NP-SBJ.* !idomsleaf \*.*
+IP.* idoms [7]V.*|M.*|R.*|B.*
+[7]V.*|M.*|R.*|B.* idomslemma vera|verða|virðast|munu|þykja|gerast|blifa|blífa|heita

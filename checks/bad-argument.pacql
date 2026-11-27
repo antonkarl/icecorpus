@@ -1,0 +1,4 @@
+# Bad argument
+# from icecorpus parsing/sanity_checks/bad-argument.q
+[8].* idoms @.*-SBJ.*|.*-OB[12]+
+[8].* !haslabel IP.*|VP|RRC.*|FRAG

@@ -1,0 +1,75 @@
+# Case agreement error
+# from icecorpus parsing/sanity_checks/case-agreement-error.q
+@NP.*|NX labelexists
+
+either:
+NP.*|NX idoms [1].*-N
+NP.*|NX idoms [2].*-A|.*-D|.*-G
+
+or:
+NP.*|NX idoms [1].*-N
+NP.*|NX idoms [4]NP-PRN
+[4]NP-PRN !hasindex
+[4]NP-PRN idoms [2].*-A|.*-D|.*-G
+
+or:
+NP.*|NX idoms [3]NP-PRN
+[3]NP-PRN !hasindex
+[3]NP-PRN idoms [1].*-N
+NP.*|NX idoms [2].*-A|.*-D|.*-G
+
+or:
+NP.*|NX idoms [3]NP-PRN
+[3]NP-PRN !hasindex
+[3]NP-PRN idoms [1].*-N
+NP.*|NX idoms [4]NP-PRN
+[4]NP-PRN !hasindex
+[4]NP-PRN idoms [2].*-A|.*-D|.*-G
+
+or:
+NP.*|NX idoms [1].*-A
+NP.*|NX idoms [2].*-D|.*-G
+
+or:
+NP.*|NX idoms [1].*-A
+NP.*|NX idoms [4]NP-PRN
+[4]NP-PRN !hasindex
+[4]NP-PRN idoms [2].*-D|.*-G
+
+or:
+NP.*|NX idoms [3]NP-PRN
+[3]NP-PRN !hasindex
+[3]NP-PRN idoms [1].*-A
+NP.*|NX idoms [2].*-D|.*-G
+
+or:
+NP.*|NX idoms [3]NP-PRN
+[3]NP-PRN !hasindex
+[3]NP-PRN idoms [1].*-A
+NP.*|NX idoms [4]NP-PRN
+[4]NP-PRN !hasindex
+[4]NP-PRN idoms [2].*-D|.*-G
+
+or:
+NP.*|NX idoms [1].*-D
+NP.*|NX idoms [2].*-G
+
+or:
+NP.*|NX idoms [1].*-D
+NP.*|NX idoms [4]NP-PRN
+[4]NP-PRN !hasindex
+[4]NP-PRN idoms [2].*-G
+
+or:
+NP.*|NX idoms [3]NP-PRN
+[3]NP-PRN !hasindex
+[3]NP-PRN idoms [1].*-D
+NP.*|NX idoms [2].*-G
+
+or:
+NP.*|NX idoms [3]NP-PRN
+[3]NP-PRN !hasindex
+[3]NP-PRN idoms [1].*-D
+NP.*|NX idoms [4]NP-PRN
+[4]NP-PRN !hasindex
+[4]NP-PRN idoms [2].*-G

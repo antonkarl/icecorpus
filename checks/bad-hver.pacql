@@ -1,0 +1,5 @@
+# Bad HVER
+# from icecorpus parsing/sanity_checks/bad-hver.q
+[9].* idoms @WPRO.*|PRO.*
+[9].* !haslabel WNP.*
+WPRO.*|PRO.* idomsleaf hver.*|HVER.*|Hver.*

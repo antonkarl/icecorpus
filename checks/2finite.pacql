@@ -1,0 +1,6 @@
+# Two finite verbs in the same IP
+# from icecorpus parsing/sanity_checks/2finite.q
+define: icepahc.def
+
+IP.* idoms @[1]finiteVerb
+IP.* idoms [2]finiteVerb

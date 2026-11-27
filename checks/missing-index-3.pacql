@@ -1,0 +1,5 @@
+# Missing index
+# from icecorpus parsing/sanity_checks/missing-index-3.q
+# CorpusSearch never flagged anything with this query (it marks a trace's
+# text, where it cannot add a node); this check finds traces without an index.
+.* idomsleaf \*ICH\*|\*T\*

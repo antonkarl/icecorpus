@@ -1,0 +1,17 @@
+# How Treebank Studio reads the IcePaHC files when Annotald runs the checks:
+# which label holds the tree ID, which labels are punctuation and codes
+# (skipped in "only daughter" and "number of daughters" tests), and that words
+# are written word-lemma. The same settings as Treebank Studio's manifest for
+# IcePaHC 2024.03 (manifests/icepahc-v2024.03.toml). Annotald uses only
+# these format settings.
+
+[corpus]
+id = "icepahc-checks"
+name = "IcePaHC (format for the checks)"
+files = "../finished/*.psd"
+
+[format]
+lemma_separator = "-"
+id_label = "ID"
+punctuation_labels = [",", ".", "\"", ":", ";", "-", "LB"]
+code_labels = ["CODE"]

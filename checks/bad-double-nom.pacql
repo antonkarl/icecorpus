@@ -1,0 +1,6 @@
+# Two nominatives
+# from icecorpus parsing/sanity_checks/bad-double-nom.q
+IP.* idoms @[1]NP-SBJ.*|NP-OB.*|NP-ADV|NP-DIR|NP-TMP
+IP.* idoms [2]NP-SBJ.*|NP-OB.*|NP-ADV|NP-DIR|NP-TMP
+[1]NP-SBJ.*|NP-OB.*|NP-ADV|NP-DIR|NP-TMP idoms [3].*-N
+[2]NP-SBJ.*|NP-OB.*|NP-ADV|NP-DIR|NP-TMP idoms [4].*-N

@@ -1,0 +1,8 @@
+# Bad CP-REL
+# from icecorpus parsing/sanity_checks/bad-cp-rel.q
+[9].* idoms @[1]CP-REL|CP-DEG|CP-DEG-SPE|CP-REL-SPE
+[1]CP-REL|CP-DEG|CP-DEG-SPE|CP-REL-SPE !hasindex
+
+none:
+[9].* !haslabel IP.*|PP.*
+[8].* idoms [9].*

@@ -1,0 +1,5 @@
+# RSP no LFD
+# from icecorpus parsing/sanity_checks/rsp-no-lfd.q
+IP-SUB.*|IP-MAT.*|IP-IMP.* idoms @.*-RSP
+.*-RSP !hasindex
+IP-SUB.*|IP-MAT.*|IP-IMP.* !idoms .*-LFD|.*-LFD-SPE

@@ -1,0 +1,11 @@
+# Missing CP
+# from icecorpus parsing/sanity_checks/missing-cp.q
+# Differs from CorpusSearch: CS's '!x idoms y' only looks for x properly inside a node:
+# boundary, so it never flags a clause whose mother is not inside an IP (a top-level
+# clause, or one right under a top-level FRAG ...). This check flags those too.
+# Also, CS's CONJP does not match an indexed CONJP-2, so CS flagged IP-SUBs
+# that are under a CONJP-2; this check does not.
+@IP-SUB.* labelexists
+
+none:
+CP.*|CONJP|IP-SUB.* idoms IP-SUB.*

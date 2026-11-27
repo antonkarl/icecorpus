@@ -1,0 +1,18 @@
+# Annotald 2 for IcePaHC. Annotald finds this file when it opens a .psd file
+# anywhere in this repository (finished/, parsing/, ...). Paths are relative
+# to this folder. Added 27 November 2026.
+
+# the sanity checks, as PaCQL queries (one .pacql file each), run live
+# while annotating
+checks = "checks"
+
+# how Treebank Studio reads the files when it runs the checks (punctuation,
+# CODE, ID, word-lemma)
+manifest = "checks/format.toml"
+
+# IcePaHC words are written word-lemma: show the Lemmas checkbox
+lemmas = true
+
+# Key bindings: Annotald's built-in defaults are the IcePaHC keys. To use the
+# old treedrawing settings file instead, or add your own after it:
+# settings = ["treedrawing/settings.js"]

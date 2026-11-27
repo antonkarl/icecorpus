@@ -1,0 +1,9 @@
+# Bad PP case
+# from icecorpus parsing/sanity_checks/bad-pp-case.q
+# CS's 'of' never matches (IcePaHC's text is of-of, word and lemma); here *of* is
+# left out, as meant.
+IP.* doms P
+P hassister @NP
+NP !hasindex
+NP idoms .*-N
+P idomsleaf !(of|en.*|nema.*)

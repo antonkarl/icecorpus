@@ -1,0 +1,6 @@
+# Bad WPRO
+# from icecorpus parsing/sanity_checks/bad-wpro.q
+WNP.* idoms @WPRO.*|PRO.*
+WPRO.*|PRO.* idomsleaf hv.*
+WNP.* idomstotal> 1
+WNP.* !idoms ADV.*|Q.*|.*-PRN.*

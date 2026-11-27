@@ -1,0 +1,20 @@
+# Bare ADJP at IP level
+# from icecorpus parsing/sanity_checks/bad-bare-adjp-1.q
+# CS's gerast and gerist never match (the text is gerast-gera); left out.
+define: icepahc.def
+
+IP.* idoms @ADJP
+ADJP !hasindex
+IP.* idoms finiteVerb
+IP.* !idoms B.*|R.*
+finiteVerb !haslabel B.*|R.*
+finiteVerb idomslemma !(vera|verða|virðast|munu)
+finiteVerb idomsleaf !(þyk.*|blif.*|blíf.*|heit.*|hét.*)
+
+none:
+IP.* idoms [7]V.*|M.*
+[7]V.*|M.* idomslemma vera|verða|virðast|munu
+
+none:
+IP.* idoms [6]V.*|M.*
+[6]V.*|M.* idomsleaf þyk.*|blif.*|blíf.*|heit.*|hét.*

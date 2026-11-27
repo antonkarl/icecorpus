@@ -1,0 +1,8 @@
+# Bad NP-PRD
+# from icecorpus parsing/sanity_checks/bad-np-prd.q
+define: icepahc.def
+
+IP-MAT.*|IP-SUB.* idoms finiteVerb
+IP-MAT.*|IP-SUB.* idoms @NP-PRD
+NP-PRD !hasindex
+NP-PRD idoms .*-A|.*-D|.*-G

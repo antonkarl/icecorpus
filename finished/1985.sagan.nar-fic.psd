@@ -5550,7 +5550,8 @@
 			  (NP-SBJ (PRO-N þú-þú))
 			  (IP-INF-SPE (TO að-að) (VB skreppa-skreppa)))
 	      (. ?-?)
-	      (IP-MAT-PRN (VBPI hváir-hvá)
+	      (IP-MAT-PRN (CODE {COM:XXX})
+			  (VBPI hváir-hvá)
 			  (NP-SBJ (NPR-N Sista-sista))
 			  (NEG ekki-ekki)
 			  (PP (P með-með)
@@ -17755,7 +17756,7 @@
 ( (IP-MAT (NP-SBJ (ADJ-N Hlý-hlýr) (N-N sæng-sæng))
 	  (VBPI breiðir-breiða)
 	  (RP yfir-yfir))
-  (CODE {COM:possibly_RNR}))
+  (CODE {COM:possibly_RNR}) (ID 1985.SAGAN.NAR-FIC,.1502))
 
 ( (IP-MAT (CONJ og-og)
 	  (NP-SBJ *con*)
@@ -19823,7 +19824,7 @@
        (NP (N-N liðsmunur$-liðsmunur) (D-N $inn-hinn))
        (. !-!)
        (. .-.))
-  (CODE {COM:text_has_exlamation_mark_and_full_stop}))
+  (CODE {COM:text_has_exlamation_mark_and_full_stop}) (ID 1985.SAGAN.NAR-FIC,.1676))
 
 ( (IP-MAT (NP-SBJ (D-N Þetta-þessi))
 	  (BEDI var-vera)
@@ -22874,7 +22875,7 @@
 	  (NP-SBJ (NPR-N Bylgja-bylgja))
 	  (PP (P með-með)
 	      (NP (NPR-A Einvíddarmann$-einvíddarmaður) (D-A $inn-hinn))))
-  (CODE {COM:Einvíddarmanninn_is_in_italics_in_the_text}))
+  (CODE {COM:Einvíddarmanninn_is_in_italics_in_the_text}) (ID 1985.SAGAN.NAR-FIC,.1951))
 
 ( (IP-MAT (CONJ en-en)
 	  (NP-SBJ (NPR-N Andri-andri))

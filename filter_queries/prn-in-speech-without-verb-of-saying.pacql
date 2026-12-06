@@ -1,0 +1,6 @@
+# IP-MAT-PRN without -SPE inside speech, with no verb of saying: the speaker's own aside or the narrator's?
+[2].*SPE.* doms @[1](?!.*SPE)IP-MAT-(.*-)?PRN([-=].*)?
+
+none:
+[1](?!.*SPE)IP-MAT-(.*-)?PRN([-=].*)? idoms [3](VB|BE|HV|DO|RD|MD).*
+[3](VB|BE|HV|DO|RD|MD).* idomslemma segja|mæla|svara|kveða|spyrja|ansa|anza|kalla|hrópa|æpa|tauta|hvísla|ítreka|andsvara

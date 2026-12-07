@@ -1,0 +1,14 @@
+# CP-QUE-SPE after a verb of saying with an overt subject before the verb, no quote mark: an indirect question, or no question?
+[1](VB|BE|HV|DO|RD|MD).* sprec @[2]CP-QUE.*SPE.*
+[1](VB|BE|HV|DO|RD|MD).* idomslemma segja|mæla|svara|kveða|spyrja|ansa|anza|kalla|hrópa|æpa|tauta|hvísla|ítreka|andsvara
+[2]CP-QUE.*SPE.* idoms [5]IP-SUB.*
+[5]IP-SUB.* idoms [6](VB|BE|HV|DO|RD|MD)[PD].*
+[5]IP-SUB.* idoms [7]NP-SBJ.*
+[7]NP-SBJ.* domswords> 0
+[7]NP-SBJ.* precedes [6](VB|BE|HV|DO|RD|MD)[PD].*
+
+none:
+[4].*SPE.* doms [1](VB|BE|HV|DO|RD|MD).*
+
+none:
+[8]" sprec [2]CP-QUE.*SPE.*

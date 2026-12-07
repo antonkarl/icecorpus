@@ -1,0 +1,11 @@
+# CP-QUE after a verb of saying and a comma, colon or quote mark, verb before subject, without -SPE: a direct question?
+[1](VB|BE|HV|DO|RD|MD).* sprec @[2](?!.*SPE)CP-QUE.*
+[1](VB|BE|HV|DO|RD|MD).* idomslemma segja|mæla|svara|kveða|spyrja|ansa|anza|kalla|hrópa|æpa|tauta|hvísla|ítreka|andsvara
+[3](,|") isprec [2](?!.*SPE)CP-QUE.*
+[2](?!.*SPE)CP-QUE.* idoms [5]IP-SUB.*
+[5]IP-SUB.* idoms [6](VB|BE|HV|DO|RD|MD)[PD].*
+[5]IP-SUB.* idoms [7]NP-SBJ.*
+[6](VB|BE|HV|DO|RD|MD)[PD].* precedes [7]NP-SBJ.*
+
+none:
+[4].*SPE.* doms [2](?!.*SPE)CP-QUE.*
